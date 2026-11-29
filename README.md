@@ -15,8 +15,18 @@
 - 맥은 macOS 15 이상(OpenCV 5.1 설치 파일 기준), 윈도우 x64·ARM, 리눅스
 - 인텔 맥은 MediaPipe 설치 파일이 없어서 아래 "OpenCV만 쓰는 방식"만 쓸 수 있습니다
 
+## 코드 받기
+둘 중 하나로 받습니다.
+
+```bash
+git clone https://github.com/jhjdev1115/rock-scissors-paper_game.git   # Git으로 받기
+cd rock-scissors-paper_game                                             # 받은 폴더로 이동
+```
+
+Git이 없으면 이 페이지 위쪽 초록색 **Code** 버튼 → **Download ZIP**으로 받아 압축을 풀고, 터미널에서 그 폴더로 이동합니다.
+
 ## 설치
-레포를 받은 폴더(맨 위 폴더)에서 차례로 실행합니다.
+받은 폴더(맨 위 폴더)에서 차례로 실행합니다.
 
 ```bash
 python3 -m venv .venv                      # 가상환경 만들기

@@ -1,0 +1,26 @@
+# 모델 파일 (src/get_models.py로 받는다)
+models/
+*.task
+*.tflite
+*.onnx
+
+# 동영상·사진
+*.mp4
+*.mov
+*.mkv
+*.avi
+captures/
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 비밀 정보
+.env
+.env.*
+
+# OS
+.DS_Store
